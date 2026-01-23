@@ -50,19 +50,20 @@ amazon-product-scraper/
 
 ⚙️ Installation
 
-Clone the repository:
+1:Clone the repository:
 
 git clone https://github.com/zainabmehnaz/amazon-product-scraper.git
 cd amazon-product-scraper
 
 
-Create and activate a virtual environment:
+
+2:Create and activate a virtual environment:
 
 python -m venv .venv
 source .venv/bin/activate   # Windows: .venv\Scripts\activate
 
 
-Install dependencies:
+3:Install dependencies:
 
 pip install -r requirements.txt
 playwright install
